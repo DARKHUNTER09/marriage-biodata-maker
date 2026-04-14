@@ -1,0 +1,107 @@
+export const SECTIONS = [
+  {
+    id: "personal",
+    label: "Personal Info",
+    icon: "👤",
+    fields: [
+      { id: "fullName",       label: "Full Name",       required: true,  type: "text",   placeholder: "e.g. Priya Sharma" },
+      { id: "dob",            label: "Date of Birth",   required: true,  type: "date" },
+      { id: "timeOfBirth",    label: "Time of Birth",                    type: "time" },
+      { id: "placeOfBirth",   label: "Place of Birth",  required: true,  type: "text",   placeholder: "e.g. Mumbai, Maharashtra" },
+      { id: "bloodGroup",     label: "Blood Group",                      type: "select", options: ["A+","A-","B+","B-","O+","O-","AB+","AB-"] },
+      { id: "height",         label: "Height",          required: true,  type: "text",   placeholder: 'e.g. 5\'6"' },
+      { id: "weight",         label: "Weight",                           type: "text",   placeholder: "e.g. 60 kg" },
+      { id: "complexion",     label: "Complexion",                       type: "select", options: ["Fair","Wheatish","Wheatish Brown","Dark","Very Fair"] },
+      { id: "physicalStatus", label: "Physical Status",                  type: "select", options: ["Normal","Differently Abled"] },
+      { id: "maritalStatus",  label: "Marital Status",                   type: "select", options: ["Never Married","Divorced","Widowed","Awaiting Divorce"] },
+    ],
+  },
+  {
+    id: "religion",
+    label: "Religion & Culture",
+    icon: "🕉️",
+    fields: [
+      { id: "religion",     label: "Religion",         required: true, type: "select", options: ["Hindu","Muslim","Christian","Sikh","Jain","Buddhist","Other"] },
+      { id: "caste",        label: "Caste / Community",                type: "text",   placeholder: "e.g. Brahmin" },
+      { id: "subCaste",     label: "Sub-Caste",                        type: "text",   placeholder: "e.g. Iyer" },
+      { id: "gotra",        label: "Gotra",                            type: "text",   placeholder: "e.g. Bharadwaj" },
+      { id: "raasi",        label: "Raasi / Zodiac",                   type: "text",   placeholder: "e.g. Mithuna / Gemini" },
+      { id: "nakshatra",    label: "Nakshatra / Star",                 type: "text",   placeholder: "e.g. Mrigasira" },
+      { id: "dosham",       label: "Dosham",                           type: "select", options: ["None","Chevvai Dosham","Kala Sarpa","Naga Dosham","Other"] },
+      { id: "motherTongue", label: "Mother Tongue",                    type: "text",   placeholder: "e.g. Tamil" },
+    ],
+  },
+  {
+    id: "education",
+    label: "Education & Career",
+    icon: "🎓",
+    fields: [
+      { id: "education",     label: "Highest Education",  required: true, type: "text",   placeholder: "e.g. B.Tech Computer Science" },
+      { id: "college",       label: "College / University",              type: "text",   placeholder: "e.g. IIT Bombay" },
+      { id: "occupation",    label: "Occupation",         required: true, type: "text",   placeholder: "e.g. Software Engineer" },
+      { id: "employer",      label: "Employer / Company",                type: "text",   placeholder: "e.g. Infosys" },
+      { id: "annualIncome",  label: "Annual Income",                     type: "text",   placeholder: "e.g. ₹12 LPA" },
+      { id: "workLocation",  label: "Work Location",                     type: "text",   placeholder: "e.g. Bangalore" },
+      { id: "workingAbroad", label: "Working Abroad?",                   type: "select", options: ["No","Yes - USA","Yes - UK","Yes - Canada","Yes - Australia","Yes - Other"] },
+    ],
+  },
+  {
+    id: "family",
+    label: "Family Details",
+    icon: "👨‍👩‍👧‍👦",
+    fields: [
+      { id: "fatherName",       label: "Father's Name",       required: true, type: "text",   placeholder: "e.g. Ramesh Sharma" },
+      { id: "fatherOccupation", label: "Father's Occupation",               type: "text",   placeholder: "e.g. Retired Government Officer" },
+      { id: "motherName",       label: "Mother's Name",       required: true, type: "text",   placeholder: "e.g. Sunita Sharma" },
+      { id: "motherOccupation", label: "Mother's Occupation",               type: "text",   placeholder: "e.g. Homemaker" },
+      { id: "siblings",         label: "Siblings",                           type: "text",   placeholder: "e.g. 1 Brother (married), 1 Sister (unmarried)" },
+      { id: "familyType",       label: "Family Type",                        type: "select", options: ["Nuclear","Joint","Extended"] },
+      { id: "familyStatus",     label: "Family Status",                      type: "select", options: ["Middle Class","Upper Middle Class","Rich / Affluent","High Net Worth"] },
+      { id: "familyValues",     label: "Family Values",                      type: "select", options: ["Traditional","Moderate","Liberal"] },
+      { id: "nativePlace",      label: "Native Place",                       type: "text",   placeholder: "e.g. Chennai, Tamil Nadu" },
+    ],
+  },
+  {
+    id: "contact",
+    label: "Contact Info",
+    icon: "📞",
+    fields: [
+      { id: "address",       label: "Address",        required: true, type: "textarea", placeholder: "Full residential address" },
+      { id: "phone",         label: "Phone Number",   required: true, type: "tel",      placeholder: "e.g. +91 98765 43210" },
+      { id: "email",         label: "Email Address",                  type: "email",    placeholder: "e.g. priya@email.com" },
+      { id: "contactPerson", label: "Contact Person",                 type: "text",     placeholder: "e.g. Father - Ramesh Sharma" },
+      { id: "alternatePhone",label: "Alternate Phone",                type: "tel",      placeholder: "e.g. +91 98765 43211" },
+    ],
+  },
+  {
+    id: "partner",
+    label: "Partner Preference",
+    icon: "💑",
+    fields: [
+      { id: "partnerAgeFrom",      label: "Partner Age (From)",    type: "number",   placeholder: "e.g. 25" },
+      { id: "partnerAgeTo",        label: "Partner Age (To)",      type: "number",   placeholder: "e.g. 32" },
+      { id: "partnerHeightFrom",   label: "Partner Height (From)", type: "text",     placeholder: 'e.g. 5\'4"' },
+      { id: "partnerEducation",    label: "Partner Education",     type: "text",     placeholder: "e.g. Any Graduate" },
+      { id: "partnerOccupation",   label: "Partner Occupation",    type: "text",     placeholder: "e.g. Working preferred" },
+      { id: "partnerCaste",        label: "Partner Caste",         type: "text",     placeholder: "e.g. Same caste preferred" },
+      { id: "partnerExpectations", label: "Other Expectations",    type: "textarea", placeholder: "Any other expectations from life partner..." },
+    ],
+  },
+  {
+    id: "about",
+    label: "About Me",
+    icon: "✨",
+    fields: [
+      { id: "hobbies",   label: "Hobbies & Interests", type: "text",     placeholder: "e.g. Reading, Cooking, Travelling" },
+      { id: "languages", label: "Languages Known",      type: "text",     placeholder: "e.g. Tamil, English, Hindi" },
+      { id: "diet",      label: "Diet",                 type: "select",   options: ["Vegetarian","Non-Vegetarian","Eggetarian","Vegan","Jain Vegetarian"] },
+      { id: "smoking",   label: "Smoking",              type: "select",   options: ["No","Yes","Occasionally"] },
+      { id: "drinking",  label: "Drinking",             type: "select",   options: ["No","Yes","Occasionally"] },
+      { id: "aboutMe",   label: "About Me (Brief)",     type: "textarea", placeholder: "A short self-description..." },
+    ],
+  },
+];
+
+export const REQUIRED_FIELDS = SECTIONS.flatMap((s) =>
+  s.fields.filter((f) => f.required).map((f) => ({ ...f, section: s.label }))
+);
